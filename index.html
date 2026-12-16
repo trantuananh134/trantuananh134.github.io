@@ -1,365 +1,253 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="shortcut icon" href="publics/images/logo-main-nv.webp" type="image/x-icon"/>
-    <link rel="stylesheet" href="publics/css/styles.css">
-    <title>Thiên Long Bất Bại</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>World Origin Returns - Download Game for iOS</title>
+    <meta name="description"
+        content="World Origin Returns – Your pocket guide to the jianghu. Browse characters, items, quests, events and more in one place.">
+    <meta property="og:title" content="World Origin Returns - Download Game for iOS">
+    <meta property="og:image" content="https://cdn.gzone.tech/website/s09/ios2026-11-21/images/hero-keyart.webp">
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+    <link rel="icon" href="https://cdn.gzone.tech/website/s09/ios2026-11-21/images/app-icon.webp">
+    <link rel="apple-touch-icon" href="https://cdn.gzone.tech/website/s09/ios2026-11-21/images/app-icon.webp">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.gzone.tech/website/s09/ios2026-11-21/css/style.css">
 </head>
+
 <body>
-        <!-- LOADING -->
-    <div id="loading" class="active">
-        <div class="spinner-wrapper">
-            <div class="spinner"></div>
-            <img src="publics/images/logo-skw.webp" class="logo" />
+
+    <!-- Sticky top navigation (shows brand + button once you scroll past the header) -->
+    <nav class="topbar" id="topbar">
+        <div class="wrap topbar__in">
+            <a href="#top" class="topbar__brand">
+                <img src="https://cdn.gzone.tech/website/s09/ios2026-11-21/images/app-icon.webp" alt=""
+                    width="28" height="28">
+                <span>World Origin Returns</span>
+            </a>
+            <div class="topbar__links">
+                <a href="#screens">Screenshots</a>
+                <a href="#info">Info</a>
+                <a href="#guide">Guide</a>
+            </div>
+            <a class="btn btn--pill btn--sm js-download" href="#">Download</a>
         </div>
-    </div>
+    </nav>
 
-    <div id="content">
-        <div class="load-api">
-            <span class="element"></span>
-            <span class="element"></span>
-            <span class="element"></span>
-        </div>
-        <!-- HEADER -->
-        <header>
-            <div class="main-header">
-                <div class="mobi">
-                    <div class="logo">
-                        <img src="https://cdn.gzone.tech/website/s06/home2026-05-19/publics/images/logo-main-nv.webp" />
-                        <p>
-                            Thiên Long <br />
-                            Bất Bại
-                        </p>
-                    </div>
+    <main id="top">
 
-                    <div class="main-content">
-                        <div class="link_dowload gz-AndroidOS">
-                            <a>
-                                <img src="publics/images/down-ios.webp" width="100%" />
-                            </a>
-
-                            <a>
-                                <img src="publics/images/down-chplay.webp" width="100%" />
-                            </a>
-                        </div>
-                        <div id="btn-menu_mobile" class="cursor-pointer z-[1]" onclick="handleMenuMobile()">
-                            <div class="item_menu top"></div>
-                            <div class="item_menu center"></div>
-                            <div class="item_menu bottom"></div>
-                        </div>
-                    </div>
+        <!-- Hero banner -->
+        <section class="wrap hero" style="display: none">
+            <div class="hero__card">
+                <img class="hero__art" src="https://cdn.gzone.tech/website/s09/ios2026-11-21/images/hero-keyart.webp"
+                    alt="World Origin Returns" width="1672" height="941">
+                <div class="hero__shade"></div>
+                <div class="hero__txt">
+                    <span class="hero__eyebrow">Open Beta · 10:00 AM 21.11.2026</span>
+                    <img class="hero__logo" src="https://cdn.gzone.tech/website/s09/ios2026-11-21/images/logo.webp"
+                        alt="World Origin Returns" width="800" height="533">
+                    <p>The jianghu of our youth officially returns</p>
                 </div>
+            </div>
+        </section>
 
-                <div id="menu_mobile">
-                    <a href="javascript:void(0);">
-                        <span>
-                            <img src="publics/images/ic-home.webp" />
-                        </span>
-                        Trang chủ
-                    </a>
-                    <a href="javascript:void(0);">
-                        <span>
-                            <img src="publics/images/ic-fb.webp" />
-                        </span>
-                        Fanpage
-                    </a>
-                    <a href="javascript:void(0);">
-                        <span>
-                            <img src="publics/images/ic-commu.webp" />
-                        </span>
-                        Cộng Đồng
-                    </a>
-                    <a href="javascript:void(0);">
-                        <span>
-                            <img src="publics/images/icon-out.webp" />
-                        </span>
-                        Đăng xuất
-                    </a>
+        <!-- App header -->
+        <header class="wrap app" id="appHeader">
+            <img class="app__icon" src="https://cdn-media.gzone.tech/media/content/e08/20261216-092142-75199b8a.webp"
+                alt="World Origin Returns app icon" width="512" height="512">
+            <div class="app__meta">
+                <h1 class="app__title">World Origin Returns <span class="badge">18+</span></h1>
+                <h2 class="app__sub">Your Pocket Guide to the Jianghu – Characters, Items, Quests &amp; Events</h2>
+                <a class="app__dev" href="https://gzone.vn" target="_blank" rel="noopener">GZONE GLOBAL LIMITED</a>
+                <p class="app__note">This app is available for iPhone and iPad only.</p>
+                <div class="app__actions">
+                    <a class="btn js-download" href="#">Download</a>
+                    <a class="btn btn--ghost" href="#guide">Guide</a>
                 </div>
             </div>
         </header>
 
-        <div class="waring">
-            <img src="publics/images/waring-desk.webp" alt="18+" class="desk" />
-            <img src="publics/images/waring-mobi.webp" width="100%" class="mobi" />
-        </div>
-        <!-- TAB 1 -->
-        <section class="tab1">
-            <div class="background">
-                <img src="publics/images/tab1/bg-desk.webp" width="100%" class="desk"/>
-                <img src="publics/images/tab1/bg-mb.webp" width="100%" class="mobi"/>
-            </div>  
-            <div class="nhatkiem">
-                <img src="publics/images/tab1/nhatkiem.webp" width="100%" />
-                <img src="publics/images/tab1/nhatkiem.webp" width="100%" class="lightSweep" />
-            </div>
-            <div class="content">
-                <img src="publics/images/tab1/content.webp" width="100%" />
-            </div>
-            <div class="hoibao">
-                <img src="publics/images/tab1/btn-hoibao.webp" width="100%" />
-            </div>
-            <div class="taigame">
-                <img src="publics/images/tab1/btn-taigame.webp" width="100%" />
-            </div>
-            <div class="napthe">
-                <img src="publics/images/tab1/btn-napthe.webp" width="100%" />
-            </div>
+        <!-- App Store–style stats strip -->
+        <section class="wrap">
+            <ul class="stats">
+                <li><small>Age</small><b>18+</b><span>Years old</span></li>
+                <li><small>Category</small><b class="stats__ic">⚔</b><span>RPG</span></li>
+                <li><small>Sects</small><b>9</b><span>Classes</span></li>
+                <li><small>Publisher</small><b class="stats__ic">◎</b><span>GZONE</span></li>
+                <li><small>Language</small><b>EN</b><span>English</span></li>
+                <li><small>Region</small><b>GL</b><span>Global</span></li>
+            </ul>
         </section>
-        <!-- TAB 2 -->
-        <section class="tab2">
-            <div class="background">
-                <img src="publics/images/tab2/bg-desk.webp" width="100%" class="desk"/>
-                <img src="publics/images/tab2/bg-mb.webp" width="100%" class="mobi"/>
-            </div>
-            <!-- Panel báo danh lớn -->
-            <div class="panel">
-                <img src="publics/images/tab2/bg-baodanh.webp" width="100%" class="desk" />
-                <img src="publics/images/tab2/bg-baodanh-mb.webp" width="100%" class="mobi" />
-                <div class="count">
-                    ĐÃ CÓ <b>10.000</b> ĐẠI HIỆP BÁO DANH NHẬN QUÀ
-                </div>
-                <div class="panel-btn btn-brightness">
-                    <img src="publics/images/tab2/btn-baodanh.webp" width="100%" />
-                </div>
-                <div class="panel-divider">
-                    <img src="publics/images/tab2/text-quabaodanh.webp" width="100%" />
-                </div>
-                <div class="panel-items">
-                    <img src="publics/images/tab2/item.webp" alt="Quà" />
-                    <img src="publics/images/tab2/item.webp" alt="Quà" />
-                    <img src="publics/images/tab2/item.webp" alt="Quà" />
-                    <img src="publics/images/tab2/item.webp" alt="Quà" />
-                    <img src="publics/images/tab2/item.webp" alt="Quà" />
-                </div>
-            </div>
 
-            <!-- Scroll quà checkin -->
-            <div class="scroll checkin">
-                <img src="publics/images/tab2/bg-qua.webp" width="100%" />
-                <div class="scroll-title">
-                    <img src="publics/images/tab2/text-quacheckin.webp" width="100%" />
-                </div>
-                <div class="items">
-                    <img src="publics/images/tab2/item.webp" alt="Quà" />
-                    <img src="publics/images/tab2/item.webp" alt="Quà" />
-                    <img src="publics/images/tab2/item.webp" alt="Quà" />
-                    <img src="publics/images/tab2/item.webp" alt="Quà" />
-                    <img src="publics/images/tab2/item.webp" alt="Quà" />
-                    <img src="publics/images/tab2/item.webp" alt="Quà" />
-                </div>
-                <div class="scroll-btn btn-brightness">
-                    <img src="publics/images/tab2/btn-xemchitiet.webp" width="100%" />
+        <!-- Screenshots -->
+        <section class="wrap sec" id="screens">
+            <div class="sec__head">
+                <h2>Screenshots</h2>
+                <div class="arrows">
+                    <button class="arrow" data-scroll="#shots" data-dir="-1" aria-label="Previous screenshots">‹</button>
+                    <button class="arrow" data-scroll="#shots" data-dir="1" aria-label="Next screenshots">›</button>
                 </div>
             </div>
-
-            <!-- Scroll quà tạo nhân vật sớm -->
-            <div class="scroll taonv">
-                <img src="publics/images/tab2/bg-qua.webp" width="100%" />
-                <div class="scroll-title">
-                    <img src="publics/images/tab2/text-quataonv.webp" width="100%" />
-                </div>
-                <div class="items">
-                    <img src="publics/images/tab2/item.webp" alt="Quà" />
-                    <img src="publics/images/tab2/item.webp" alt="Quà" />
-                    <img src="publics/images/tab2/item.webp" alt="Quà" />
-                    <img src="publics/images/tab2/item.webp" alt="Quà" />
-                    <img src="publics/images/tab2/item.webp" alt="Quà" />
-                    <img src="publics/images/tab2/item.webp" alt="Quà" />
-                </div>
-                <div class="scroll-btn btn-brightness">
-                    <img src="publics/images/tab2/btn-xemchitiet.webp" width="100%" />
-                </div>
-            </div>
-
-            <!-- Rail dọc bên phải -->
-            <div class="rail">
-                <a class="sever btn-brightness">
-                    <img src="publics/images/tab2/btn-sever.webp" width="100%" class="desk" />
-                </a>
-                <a class="drop btn-brightness">
-                    <img src="publics/images/tab2/btn-drop.webp" width="100%" class="desk"   />
-                </a>
-                <a class="cskh btn-brightness">
-                    <img src="publics/images/tab2/btn-cskh.webp" width="100%" class="desk"/>
-                </a>
-                <a class="totop btn-brightness">
-                    <img src="publics/images/tab2/btn.webp" width="100%" class="desk" />
-                </a>
-            </div>
+            <div class="rail" id="shots"></div>
+            <p class="devices"><span class="dev-ic"></span>iPhone &nbsp;·&nbsp; iPad</p>
         </section>
-        <!-- TAB 3 -->
-        <section class="tab3">
-            <div class="background">
-                <img src="publics/images/tab3/bg-desk.webp" width="100%" class="desk"/>
-                <img src="publics/images/tab3/bg-mb.webp" width="100%" class="mobi"/>
-            </div>
-            
-            <div class="cards">
-                <div class="card">
-                    <img class="nv-img" src="publics/images/tab3/nv.webp" width="100%" />
-                    <a class="duatop btn-brightness">
-                        <img src="publics/images/tab3/btn.webp" width="100%" />
-                        <span>Đua Top Máy Chủ</span>
-                    </a>
-                </div>
-                <div class="card">
-                    <img class="nv-img" src="publics/images/tab3/nv.webp" width="100%" />
-                    <a class="duatop btn-brightness">
-                        <img src="publics/images/tab3/btn.webp" width="100%" />
-                        <span>Đua Top Máy Chủ</span>
-                    </a>
-                </div>
-                <div class="card">
-                    <img class="nv-img" src="publics/images/tab3/nv.webp" width="100%" />
-                    <a class="duatop btn-brightness">
-                        <img src="publics/images/tab3/btn.webp" width="100%" />
-                        <span>Đua Top Máy Chủ</span>
-                    </a>
-                </div>
-                <div class="card">
-                    <img class="nv-img" src="publics/images/tab3/nv.webp" width="100%" />
-                    <a class="duatop btn-brightness">
-                        <img src="publics/images/tab3/btn.webp" width="100%" />
-                        <span>Đua Top Máy Chủ</span>
-                    </a>
-                </div>
-                <div class="card">
-                    <img class="nv-img" src="publics/images/tab3/nv.webp" width="100%" />
-                    <a class="duatop btn-brightness">
-                        <img src="publics/images/tab3/btn.webp" width="100%" />
-                        <span>Đua Top Máy Chủ</span>
-                    </a>
-                </div>
-            </div>
 
-            <div class="links">
-                <a class="btn-brightness download">
-                    <img src="publics/images/tab3/btn-download.webp" width="100%" />
-                    <img src="publics/images/tab3/btn-download.webp" width="100%" class="lightSweep" />
-                </a>
-                <a class="btn-brightness gifcode">
-                    <img src="publics/images/tab3/btn-gifcode.webp" width="100%" />
-                    <img src="publics/images/tab3/btn-gifcode.webp" width="100%" class="lightSweep" />
-                </a>
-                <a class="btn-brightness fanpage">
-                    <img src="publics/images/tab3/btn-fanpage.webp" width="100%" />
-                    <img src="publics/images/tab3/btn-fanpage.webp" width="100%" class="lightSweep" />
-                </a>
-                <a class="btn-brightness group">
-                    <img src="publics/images/tab3/btn-group.webp" width="100%" />
-                    <img src="publics/images/tab3/btn-group.webp" width="100%" class="lightSweep" />
-                </a>
+        <!-- Description -->
+        <section class="wrap sec">
+            <div class="desc" id="desc">
+                <p><b>World Origin Returns</b> is a community-made reference guide for players who want to explore and
+                    understand the game more easily.</p>
+                <p>The app organizes useful game information into clear categories, making it convenient to browse,
+                    search, and quickly find the information you need.</p>
+                <p><b>Features</b></p>
+                <ul>
+                    <li>Browse game information by category</li>
+                    <li>Explore character profiles and related details</li>
+                    <li>Look up items, weapons, quests, and other game content</li>
+                    <li>Check information about events and game updates</li>
+                    <li>Compare character information for easier reference</li>
+                    <li>Receive notifications about information and content updates</li>
+                </ul>
+                <p><b>Who Is It For?</b></p>
+                <ul>
+                    <li>Players learning the game's systems</li>
+                    <li>Experienced players looking for a quick reference</li>
+                    <li>Players who enjoy exploring character, item, quest, and event information</li>
+                </ul>
+                <p><b>Community-Made Reference App</b></p>
+                <p>World Origin Returns is an independent fan-made application created to help players organize and
+                    access publicly available game information.</p>
+                <p>This application is not affiliated with, sponsored by, or endorsed by the game's developer or
+                    publisher.</p>
             </div>
+            <button class="more" id="descMore">more</button>
+        </section>
 
-            <!-- FOOTER -->
-            <footer>
-            <div class="content flex-center">
-                <div class="logo">
-                    <img src="https://cdn.gzone.tech/website/s06/home2026-05-19/publics/images/logo-skw.webp"
-                        class="logo-gzone" />
+        <!-- Information -->
+        <section class="wrap sec" id="info">
+            <h2>Information</h2>
+            <dl class="info">
+                <div>
+                    <dt>Provider</dt>
+                    <dd>GZONE JSC</dd>
                 </div>
+                <div>
+                    <dt>Size</dt>
+                    <dd id="appSize">—</dd>
+                </div>
+                <div>
+                    <dt>Category</dt>
+                    <dd>RPG</dd>
+                </div>
+                <div>
+                    <dt>Compatibility</dt>
+                    <dd><b>iPhone</b><br>Requires iOS 12.0 or later.<br><b>iPad</b><br>Requires iPadOS 12.0 or later.</dd>
+                </div>
+                <div>
+                    <dt>Languages</dt>
+                    <dd>English</dd>
+                </div>
+                <div>
+                    <dt>Age Rating</dt>
+                    <dd>18+</dd>
+                </div>
+                <div>
+                    <dt>Copyright</dt>
+                    <dd>© GZONE JSC</dd>
+                </div>
+                <div>
+                    <dt>Support</dt>
+                    <dd><a href="tel:1900088885">1900 088 885</a><br><a href="/cdn-cgi/l/email-protection#3e56514a4c517e4d5549104850"><span class="__cf_email__" data-cfemail="01696e75736e41726a762f776f">[email&#160;protected]</span></a>
+                    </dd>
+                </div>
+            </dl>
+        </section>
 
-                <div class="main-content">
-                    <div>
-                        <a href="https://skw.vn" target="_blank">About Skw | </a>
-                        <a href="https://skw.vn/support/ask/dieu-khoan-662a1509783b4" target="_blank">Điều Khoản |
-                        </a>
-                        <a href="https://id.skw.vn" target="_blank">Tài Khoản | </a>
-                        <a href="https://skw.vn/payment" target="_blank">Nạp Thẻ | </a>
-                        <a href="https://skw.vn/support" target="_blank">Hỗ trợ KH</a>
+        <!-- Installation guide -->
+        <section class="wrap sec" id="guide">
+            <h2>Installation Guide</h2>
+            <ol class="steps">
+                <li class="step">
+                    <span class="step__no">1</span>
+                    <div class="step__body">
+                        <h3>Download the game</h3>
+                        <p>Tap <b>Download</b>, choose <b>Install</b> in the popup dialog, then check the installing
+                            app on your Home Screen.</p>
+                        <div class="ios ios--alert">
+                            <p class="ios__t">“dl.muwor.com” wants to install “World Origin Returns”</p>
+                            <div class="ios__btns"><span>Cancel</span><span><b>Install</b></span></div>
+                        </div>
                     </div>
-                    <div>
-                        <p>CÔNG TY CỔ PHẦN SKYWAY</p>
-                        <p>Email: hotro@skw.vn | Hotline: 1900 088 885</p>
-                        <p>Thời gian: 8:00 - 22:00 tất cả các ngày (GMT + 7)</p>
-                        <p>Giấy phép G1 số: <a href="https://giayphep.abei.gov.vn/g1/132077" target="_blank">Số
-                                214/QĐ-PTTH&TTĐT ngày 29/04/2026</a></p>
-                        <p>Chơi quá 180 phút một ngày sẽ ảnh hưởng xấu đến sức khỏe</p>
-                        <p>Chịu trách nhiệm nội dung: Ông Nguyễn Văn Thắng</p>
+                </li>
+                <li class="step">
+                    <span class="step__no">2</span>
+                    <div class="step__body">
+                        <h3>Open <b>Settings › General</b></h3>
+                        <p>If launching the game shows <i>“Untrusted Enterprise Developer”</i>, follow the steps
+                            below.</p>
+                        <div class="ios ios--list">
+                            <div class="ios__row"><i style="--c:#8e8e93">⚙</i>General<em>›</em></div>
+                        </div>
                     </div>
-                </div>
-
-                <div class="warning">
-                    <img src="https://cdn.gzone.tech/g32/landing2024-07-09/publics/images/18-footer.png"
-                        class="img-warning" />
-
-                    <a href="https://giayphep.abei.gov.vn/g1/132077" target="_blank" rel="noopener noreferrer">
-                        <img src="https://giayphep.abei.gov.vn/images/license/GameG1.svg" width="100%"
-                            alt="" />
-                    </a>
-                </div>
-            </div>
-        </footer>
+                </li>
+                <li class="step">
+                    <span class="step__no">3</span>
+                    <div class="step__body">
+                        <h3>Choose <b>VPN &amp; Device Management</b></h3>
+                        <p>Scroll to the bottom of General and choose Device Management (the name may differ depending
+                            on your iOS version).</p>
+                        <div class="ios ios--list">
+                            <div class="ios__row"><i style="--c:#007aff">⌂</i>VPN &amp; Device Management<em>›</em>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+                <li class="step">
+                    <span class="step__no">4</span>
+                    <div class="step__body">
+                        <h3>Choose the <b>Developer</b> › <b>Trust</b></h3>
+                        <p>Under <b>Enterprise App</b>, tap the developer's name, tap <b>Trust “…”</b> and confirm with
+                            <b>Trust</b>.</p>
+                        <div class="ios ios--list">
+                            <div class="ios__row ios__row--blue">Trust “Developer Name”</div>
+                        </div>
+                    </div>
+                </li>
+                <li class="step step--done">
+                    <span class="step__no">✓</span>
+                    <div class="step__body">
+                        <h3>Done</h3>
+                        <p>You can now open the game and play! If you hit a connection error, please contact our
+                            hotline at <a href="tel:1900088885">1900 088 885</a> or <a href="https://gzone.vn/support"
+                                target="_blank" rel="noopener">Customer Support</a>.</p>
+                    </div>
+                </li>
+            </ol>
         </section>
 
+    </main>
 
-</div>
+    <footer class="foot">
+        <div class="wrap">Copyright © 2026 GZONE JSC. All rights reserved.</div>
+    </footer>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-<script>
-// LOADING 
-$(document).ready(function () {
-    $("#loading").addClass("hide");
+    <!-- Screenshot lightbox -->
+    <div class="lb" id="lb" hidden>
+        <button class="lb__x" aria-label="Close">✕</button>
+        <button class="lb__nav lb__prev" aria-label="Previous image">‹</button>
+        <img class="lb__img" alt="">
+        <button class="lb__nav lb__next" aria-label="Next image">›</button>
+        <p class="lb__cap"></p>
+    </div>
 
-    setTimeout(() => {
-        document.getElementById("loading").style.display = "none";
-    }, 5000); 
-});
-// HEADER
-function handleMenuMobile() {
-    $("#btn-menu_mobile").toggleClass("active");
-    $("#menu_mobile").toggleClass("active");
-}
-//
-document.addEventListener('DOMContentLoaded', function () {
-  // Nút lên đầu trang
-  var totop = document.querySelector('.tab2 .totop');
-  if (totop) {
-    totop.addEventListener('click', function () {
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-    });
-  }
 
-  var items = [
-    document.querySelector('.tab1 .taigame'),
-    document.querySelector('.tab1 .hoibao'),
-    document.querySelector('.tab1 .napthe')
-  ].filter(Boolean);
-
-  var SPEED = 1000; 
-  var i = 0, timer = null;
-
-  function show(n) {
-    items.forEach(function (el, k) {
-      el.classList.toggle('active', k === n);
-    });
-  }
-  function stop() { clearInterval(timer); }
-  function start() {
-    stop();
-    show(i);
-    timer = setInterval(function () {
-      i = (i + 1) % items.length;
-      show(i);
-    }, SPEED);
-  }
-  items.forEach(function (el, k) {
-    el.addEventListener('mouseenter', function () {
-      i = k;     
-      stop();    
-      show(k);    
-    });
-    el.addEventListener('mouseleave', start); 
-  });
-  start();
-});
-</script>
-
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="{{ asset('E08IOS/js/main.js') }}?v=20261216"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"2ac811b417af44a7ab5421538236b341","r":1,"spa":2}' crossorigin="anonymous"></script>
 </body>
+
 </html>
